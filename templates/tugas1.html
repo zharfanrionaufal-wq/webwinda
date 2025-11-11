@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Kalkulator Logika</h2>
+<form method="POST">
+  <input type="number" name="a" placeholder="Input A (0/1)" required>
+  <input type="number" name="b" placeholder="Input B (0/1)" required>
+  <select name="op">
+    <option value="AND">AND</option>
+    <option value="OR">OR</option>
+    <option value="XOR">XOR</option>
+  </select>
+  <button type="submit">Hitung</button>
+</form>
+{% if result is not none %}
+<p>Hasil: {{ result }}</p>
+{% endif %}
+{% endblock %}

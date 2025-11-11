@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas 2 - Bidirectional Bigram</title>
+</head>
+<body>
+    <h1>Tugas 2 - Prediksi Kata Bidirectional (Bigram)</h1>
+
+    <form method="POST">
+        <label>Masukkan Kalimat:</label><br>
+        <input type="text" name="kalimat" required style="width:300px;">
+        <button type="submit">Prediksi</button>
+    </form>
+
+    {% if forward %}
+        <h3>Prediksi Forward (Kata Terakhir):</h3>
+        <p><b>{{ forward }}</b></p>
+    {% endif %}
+
+    {% if backward %}
+        <h3>Prediksi Backward (Dua Kata Pertama):</h3>
+        <p><b>{{ backward }}</b></p>
+    {% endif %}
+</body>
+</html>
